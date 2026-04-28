@@ -1,0 +1,33 @@
+# Конфиг с секретами — НИКОГДА не коммитить
+.env
+
+# Аудиозаписи пользователей
+temp_voices/
+*.ogg
+
+# Книга (личный файл)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb
